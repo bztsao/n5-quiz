@@ -7,7 +7,7 @@
 <meta name="claude:search" content="日語能力試驗 N5 程度的隨機出題練習工具。可選擇漢字讀音、漢字寫法、日翻中、中翻日與文法助詞等題型，以四選一的答案卡形式作答。每題答完都有完整解說：讀音、羅馬拼音、中文意思、詞性、動詞與形容詞變化表，以及每個選項的對錯分析。會記錄錯題，可單獨反覆練習。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+TC:wght@400;500;700;900&family=Orbitron:wght@700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Orbitron:wght@700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#ECEEF3; --grid:rgba(0,120,160,.07); --panel:#FFFFFF; --panel2:#F3F5F9;
@@ -49,7 +49,7 @@ body{margin:0;color:var(--ink);min-height:100vh;
   font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
   background:repeating-linear-gradient(0deg,var(--scan) 0 1px,transparent 1px 3px)}
-.jp{font-family:"DotGothic16","Noto Sans JP","Hiragino Sans",monospace}
+.jp{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}
 .mono{font-family:"Share Tech Mono",ui-monospace,monospace}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--yel);outline-offset:3px}
@@ -109,7 +109,7 @@ select{width:100%;font:inherit;font-weight:600;color:var(--ink);background:var(-
 .prompt.zh{font-size:30px;font-weight:700;font-family:"Noto Sans TC",sans-serif}
 .prompt.sent{font-size:23px;text-align:left;line-height:1.9;text-shadow:none}
 .prompt .blank{display:inline-block;min-width:3.2em;border-bottom:2px solid var(--yel);text-align:center;margin:0 2px;color:var(--hl)}
-.prompt small{display:block;font-size:16px;color:var(--soft);margin-top:6px;text-shadow:none;font-family:"Share Tech Mono","DotGothic16",monospace}
+.prompt small{display:block;font-size:16px;color:var(--soft);margin-top:6px;text-shadow:none;font-family:"Noto Sans JP",sans-serif}
 .opts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--panel2);border:1px solid var(--line);padding:12px 12px;font-size:19px;position:relative;
   clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%);transition:border-color .12s,background .12s}
